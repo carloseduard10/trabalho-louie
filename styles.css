@@ -1,0 +1,421 @@
+:root {
+  --sidebar-width: 296px;
+  --white: #ffffff;
+  --panel: #f6f6f6;
+  --black: #050505;
+  --gray-text: #969696;
+  --gold: #ccb98f;
+  --footer: #242423;
+  --footer-line: rgba(255, 255, 255, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--black);
+  font-family: "Lato", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.72;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page-frame {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex: 0 0 var(--sidebar-width);
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  padding: 38px 58px 30px;
+  background: var(--panel);
+  text-align: center;
+}
+
+.brand {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--black);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.brand img {
+  width: 126px;
+  height: 126px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.nav-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin-top: 27px;
+  color: #4c4c4c;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.nav-menu a {
+  position: relative;
+  width: max-content;
+  margin: 0 auto;
+  padding: 2px 0;
+}
+
+.nav-menu a:hover,
+.nav-menu a:focus-visible,
+.nav-menu .active {
+  color: var(--black);
+}
+
+.nav-menu .active::after {
+  position: absolute;
+  right: 0;
+  bottom: 1px;
+  left: 0;
+  height: 1px;
+  background: currentColor;
+  content: "";
+}
+
+.newsletter {
+  width: 179px;
+  margin-top: auto;
+}
+
+.newsletter label {
+  display: block;
+  margin-bottom: 7px;
+  color: #333333;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.newsletter-control {
+  display: flex;
+  height: 40px;
+  border: 1px solid #dedede;
+  background: var(--white);
+}
+
+.newsletter-control input {
+  min-width: 0;
+  flex: 1;
+  border: 0;
+  padding: 0 0 0 10px;
+  color: #777777;
+  font-size: 11.5px;
+  font-weight: 300;
+  outline: 0;
+}
+
+.newsletter-control button {
+  display: grid;
+  width: 37px;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: #8d8d8d;
+  cursor: pointer;
+}
+
+.main-frame {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero {
+  display: flex;
+  min-height: 607px;
+  background: #fbfbfb;
+}
+
+.hero-image {
+  flex: 0 0 49.25%;
+  min-height: 607px;
+  background-image: url("https://preview.colorlib.com/theme/louie/images/author.jpg");
+  background-position: center center;
+  background-size: cover;
+}
+
+.hero-content {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  padding: 67px 40px 48px 39px;
+  overflow: hidden;
+}
+
+.ghost-title {
+  position: absolute;
+  top: 39px;
+  left: 0px;
+  z-index: 0;
+  margin: 0;
+  color: rgba(0, 0, 0, 0.035);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 55px;
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.eyebrow,
+.hero h1,
+.intro,
+.signature,
+.socials {
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  margin: 0 0 -6px;
+  color: #aaaaaa;
+  font-size: 18px;
+  font-weight: 300;
+}
+
+.hero h1 {
+  max-width: 520px;
+  margin: 0;
+  color: var(--black);
+  font-size: 33px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.hero h1 .line {
+  display: block;
+  color: var(--black);
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero h1 .line span {
+  color: var(--gold);
+}
+
+.intro {
+  max-width: 473px;
+  margin: 20px 0 0;
+  color: var(--gray-text);
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.72;
+}
+
+.signature {
+  margin: 22px 0 13px;
+  color: #111111;
+  font-family: "Dancing Script", "Brush Script MT", cursive;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.socials {
+  display: flex;
+  gap: 14px;
+}
+
+.socials a {
+  display: grid;
+  width: 39px;
+  height: 39px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--black);
+  font-size: 17px;
+}
+
+.instagram {
+  padding: 59px 6vw 58px;
+  background: var(--white);
+}
+
+.instagram h2,
+.footer h2 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.instagram h2 {
+  margin-bottom: 39px;
+  text-align: center;
+}
+
+.photo-strip {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(110px, 1fr));
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.photo-strip img {
+  width: 100%;
+  height: 161px;
+  object-fit: cover;
+}
+
+.footer {
+  padding: 67px 8.6vw 64px;
+  background: var(--footer);
+  color: var(--white);
+}
+
+.footer-frame {
+  display: grid;
+  grid-template-columns: minmax(210px, 244px) minmax(220px, 263px) minmax(250px, 1fr);
+  gap: 24px;
+  max-width: 925px;
+  margin: 0 auto;
+}
+
+.footer h2 {
+  margin-bottom: 31px;
+}
+
+.recent-photos {
+  display: grid;
+  width: 246px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.recent-photos img {
+  width: 82px;
+  height: 82px;
+  object-fit: cover;
+}
+
+.archive-list {
+  margin: -2px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.archive-list li + li {
+  border-top: 1px solid var(--footer-line);
+}
+
+.archive-list a {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 10px 0 9px;
+  color: #a8a8a8;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.archive-list span {
+  color: var(--white);
+}
+
+.contact-info {
+  margin: -4px 0 0;
+  color: #c1c1c1;
+  font-style: normal;
+}
+
+.contact-info p {
+  display: grid;
+  grid-template-columns: 17px 1fr;
+  gap: 16px;
+  margin: 0 0 17px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+.contact-info i {
+  color: var(--white);
+  font-size: 16px;
+}
+
+.contact-info a {
+  color: var(--white);
+  font-weight: 700;
+}
+
+@media (max-width: 820px) {
+  .page-frame,
+  .hero {
+    display: block;
+  }
+
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 28px 22px;
+  }
+
+  .nav-menu {
+    flex-flow: row wrap;
+    justify-content: center;
+  }
+
+  .newsletter {
+    margin-top: 24px;
+  }
+
+  .hero-image {
+    min-height: 460px;
+  }
+
+  .hero-content {
+    padding: 46px 28px 54px;
+  }
+
+  .photo-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-frame {
+    grid-template-columns: 1fr;
+    max-width: 360px;
+  }
+}
